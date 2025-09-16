@@ -1,0 +1,164 @@
+/* ✅ Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ✅ Make Page Fully Scrollable */
+html, body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: white;
+    color: #fff;
+    height: 100%;
+    width: 100%;
+    overflow: auto; /* Ensure full scrolling */
+    display: block; /* Changed from flex to block for proper scrolling */
+    padding: 20px;
+}
+
+
+
+
+h2 {
+    color: #00feba;
+    background: linear-gradient(45deg, #00feba, #ff0080);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ✅ Improved Container */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 1100px;
+    text-align: center;
+    overflow: auto;
+    margin: 0 auto; /* Centers content */
+}
+
+/* ✅ Heading */
+h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* ✅ Summary Cards */
+.summary {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.summary-card {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+    min-width: 150px;
+}
+
+.summary-card h3 {
+    font-size: 18px;
+}
+
+.summary-card p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ✅ Table Section */
+.table-container {
+    overflow-x: auto;
+    max-height: 350px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(135deg, #1a1a2e79, #16213e7e);
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: linear-gradient(45deg, #8edbe0b4, #f8dcf496);
+    color: #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background: linear-gradient(45deg, #c2b7ebcc, #ec8ecd96);
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 2px solid #0000005b;
+}
+
+tr:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+/* ✅ Chart Fix */
+.chart-container {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Prevents unnecessary scrolling */
+    max-width: 100%;
+}
+
+/* ✅ Make Chart Responsive */
+canvas {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 400px;
+    display: block;
+}
+
+/* ✅ Ensure Page is Scrollable */
+@media (max-width: 1024px) {
+    body {
+        overflow-y: auto;
+        height: auto;
+    }
+
+    .container {
+        width: 95%;
+        max-height: none;
+    }
+
+    .summary {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+
+    /* Ensure Chart is Scrollable if Needed */
+    .chart-container {
+        overflow-x: auto;
+    }
+}

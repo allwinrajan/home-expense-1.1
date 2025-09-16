@@ -1,0 +1,118 @@
+/* ✅ Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Glassmorphism Container */
+.login-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 90%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: transform 0.3s ease-in-out;
+}
+
+h2 {
+    color: #00feba;
+    background: linear-gradient(45deg, #00feba, #ff0080);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ✅ Heading */
+h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: white;
+}
+
+/* ✅ Input Fields */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    background: rgba(1, 30, 49, 0.466);
+    color: white;
+    outline: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ✅ Input Hover & Focus Effect */
+input:focus {
+    background: rgba(118, 118, 119, 0.829);
+}
+
+
+
+button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background 0.4s ease-in-out, transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0 0px 5px 1px rgba(134, 132, 133, 0.712);
+    border: none;
+    cursor: pointer;
+    width: 300px;
+}
+
+/* Hover Effect */
+button:hover {
+    transform: scale(1.05);
+   
+}
+
+/* ✅ Error Message */
+#error-msg {
+    margin-top: 10px;
+    color: #FF4B4B;
+    font-weight: 600;
+    display: none;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+    .login-container {
+        width: 90%;
+        padding: 25px;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
